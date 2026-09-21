@@ -1,16 +1,108 @@
-# codeforces-theme README
+# Codeforces Theme for VS Code
 
-## Working with Markdown
+A Visual Studio Code color theme inspired by the classic **Codeforces submission viewer**.
 
-You can author your README using Visual Studio Code. Here are some useful editor keyboard shortcuts:
+If you spend a lot of time on Codeforces and like its familiar syntax highlighting and color palette, this theme brings that experience directly into your editor.
 
-* Split the editor (`Cmd+\` on macOS or `Ctrl+\` on Windows and Linux).
-* Toggle preview (`Shift+Cmd+V` on macOS or `Shift+Ctrl+V` on Windows and Linux).
-* Press `Ctrl+Space` (Windows, Linux, macOS) to see a list of Markdown snippets.
+## Preview
 
-## For more information
+> Add a screenshot of the theme here.
 
-* [Visual Studio Code's Markdown Support](http://code.visualstudio.com/docs/languages/markdown)
-* [Markdown Syntax Reference](https://help.github.com/articles/markdown-basics/)
+![Codeforces Theme Preview](./preview.png)
 
-**Enjoy!**
+## Features
+
+* Codeforces-inspired color palette
+* Familiar syntax highlighting
+* Designed for competitive programming
+* Works with C++, Java, Python, and other commonly used languages
+* Lightweight VS Code theme extension
+* Minimal and distraction-free editor appearance
+
+## Installation
+
+### From VS Code
+
+1. Open **Extensions** in VS Code.
+2. Search for **Codeforces Theme**.
+3. Install the extension.
+4. Open the Command Palette with:
+
+```text
+Ctrl + Shift + P
+```
+
+5. Select:
+
+```text
+Preferences: Color Theme
+```
+
+6. Choose **Codeforces Theme**.
+
+### From VSIX
+
+If you have downloaded the `.vsix` package:
+
+```bash
+code --install-extension codeforces-theme.vsix
+```
+
+Then select the theme from the VS Code color theme menu.
+
+## Recommended Setup
+
+The theme is particularly suited for competitive programming workflows.
+
+For example:
+
+* C++ development
+* Java competitive programming
+* Python problem solving
+* Codeforces practice
+* Algorithm and data-structure development
+
+## Inspiration
+
+The theme is based on the visual style of the **Codeforces submission viewer**, with the goal of making the transition between reading submissions on Codeforces and writing code in VS Code feel familiar.
+
+## Development
+
+Clone the repository:
+
+```bash
+git clone https://github.com/dnspavankumar/codeforces-theme.git
+cd codeforces-theme
+```
+
+Open the project in VS Code:
+
+```bash
+code .
+```
+
+Press:
+
+```text
+F5
+```
+
+to launch an **Extension Development Host** and preview the theme.
+
+## Project Structure
+
+```text
+codeforces-theme/
+├── themes/
+│   └── codeforces-color-theme.json
+├── package.json
+└── README.md
+```
+
+The main theme definition is stored in the `themes` directory.
+
+## Contributing
+
+Suggestions, improvements, and color adjustments are welcome.
+
+I
