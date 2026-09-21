@@ -105,4 +105,8 @@ The main theme definition is stored in the `themes` directory.
 
 Suggestions, improvements, and color adjustments are welcome.
 
-I
+If you notice a syntax highlighting difference from the Codeforces submission viewer or have an idea for improving the theme, feel free to open an issue or submit a pull request.
+
+## License
+
+See the repository license for details.
